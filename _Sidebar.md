@@ -1,0 +1,7 @@
+* [Home](https://github.com/DeltaML/federated-learning-poc/wiki)
+* [Architecture](https://github.com/DeltaML/federated-learning-poc/wiki/architecture)
+  * [Introduction](https://github.com/DeltaML/federated-learning-poc/wiki/architecture)
+* [Modules](https://github.com/DeltaML/federated-learning-poc/wiki/Modules)
+  * [Federated-Trainer](https://github.com/DeltaML/federated-learning-poc/wiki/Federated-Trainer)
+  * [Data-Owner](https://github.com/DeltaML/federated-learning-poc/wiki/Data-Owner)
+  * [Model-Buyer](https://github.com/DeltaML/federated-learning-poc/wiki/Model-Buyer)
