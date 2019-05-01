@@ -1,7 +1,6 @@
-# Introduction
+# Description
 
-[repository](https://github.com/DeltaML/federated-learning-poc/tree/master/federated_trainer)
-
+![image](https://drive.google.com/uc?export=view&id=14IrcWUwB2R4l-TpMGa0kOc4MPf8LJoPt)
 ## API
 
 ## Configuration
