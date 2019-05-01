@@ -60,3 +60,12 @@ http://federated_trainer_host:8080/model
 ```
 
 ## Configuration
+``` python3
+ACTIVE_ENCRYPTION = False
+N_ITER = 100 # El numero de iteraciones aceptables utilizando PheEncryption por ahora es 4
+DATA_OWNER_PORT = 5000
+``` 
+### Configuration details
+- ACTIVE_ENCRYPTION: _TODO_
+- N_ITER: _TODO_
+- DATA_OWNER_PORT: _TODO_
