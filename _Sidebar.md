@@ -2,7 +2,7 @@
 * [Architecture](https://github.com/DeltaML/federated-learning-poc/wiki/architecture)
   * [Introduction](https://github.com/DeltaML/federated-learning-poc/wiki/architecture)
 * [Modules](https://github.com/DeltaML/federated-learning-poc/wiki/Modules)
-  * [Encryption](https://github.com/DeltaML/federated-learning-poc/wiki/Encryption)
   * [Federated Trainer](https://github.com/DeltaML/federated-learning-poc/wiki/Federated-Trainer)
   * [Data Owner](https://github.com/DeltaML/federated-learning-poc/wiki/Data-Owner)
   * [Model Buyer](https://github.com/DeltaML/federated-learning-poc/wiki/Model-Buyer)
+  * [Encryption](https://github.com/DeltaML/federated-learning-poc/wiki/Encryption)
