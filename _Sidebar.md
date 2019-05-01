@@ -3,5 +3,6 @@
 * [Modules](https://github.com/DeltaML/federated-learning-poc/wiki/Modules)
   * [Federated Trainer](https://github.com/DeltaML/federated-learning-poc/wiki/Federated-Trainer)
   * [Data Owner](https://github.com/DeltaML/federated-learning-poc/wiki/Data-Owner)
+    * [Data Owner UI](https://github.com/DeltaML/federated-learning-poc/wiki/Loading-Dataset-UI)
   * [Model Buyer](https://github.com/DeltaML/federated-learning-poc/wiki/Model-Buyer)
   * [Encryption](https://github.com/DeltaML/federated-learning-poc/wiki/Encryption)
