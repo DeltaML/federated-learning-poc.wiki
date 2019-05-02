@@ -26,18 +26,13 @@ http://federated_trainer_host:8080/dataowner
 ``` bash
 curl -X GET \
     -H "Content-Type: application/json" \
-    -d '{
-    	  "u_id": "a60c3208-5234-11e5-96df-68f72800aadd"
-    	  "state": "OK"
-      }' \
 http://federated_trainer_host:8080/dataowner
 ```
 **Output**
 ``` json
-{
+[{
     "id":1
-}
-```
+}]```
 ### Train model
 **Input**
 ``` bash
@@ -54,9 +49,7 @@ http://federated_trainer_host:8080/model
 ```
 **Output**
 ``` json
-{
-    "id":1
-}
+200
 ```
 
 ## Configuration
